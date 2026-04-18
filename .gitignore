@@ -41,3 +41,17 @@ test-results/
 .temp/
 .tmp/
 *.tmp
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Agent Data
+imessage-agent/memory.json
+imessage-agent/token.json
+src/debug-messages.ts
+src/test-send.ts
+src/check-imessage.ts
+src/cli-trigger.ts

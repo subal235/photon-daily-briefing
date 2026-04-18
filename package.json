@@ -45,7 +45,9 @@
         "format": "biome format --write .",
         "test": "bun test",
         "test:watch": "bun test --watch",
-        "test:coverage": "bun test --coverage"
+        "test:coverage": "bun test --coverage",
+        "agent": "bun run src/agent-bridge.ts",
+        "trigger": "bun run src/cli-trigger.ts"
     },
     "dependencies": {
         "@parseaple/typedstream": "^2.0.0"
